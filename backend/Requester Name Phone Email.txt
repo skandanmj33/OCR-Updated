@@ -1,0 +1,16 @@
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: work1.pdf ===
+Requester Name Phone Email
+Romy Bailey 555-678-1234 Romy@email.com
+Work Order ID Location Address
+0010012 789 Maple Street, Seattle, WA 98101
+Priority Level Order Date and Time Date Needed Date Delivered
+High 11/09/20XX 10:00 AM 11/09/20XX 11/09/20XX
+Work Assigned To Work Billed To
+Jason Desjardins Romy Bailey
+Request Romy requested that the air conditioning system at her property be inspected and repaired
+
+--- [Context Break] ---
+
+Work Order ID Location Address

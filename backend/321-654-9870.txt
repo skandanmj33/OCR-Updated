@@ -1,0 +1,81 @@
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: web2.png ===
+321-654-9870
+Email Address
+lent Name | Soran Goodwin �Order Number | 0012345
+CClent Phone 555-987-6543, �Order Recelved By _Joson Desjarains
+Order Date & Time | 11/09/20%X900AM | Date Promised | 11/09/20% Date Detvered | 11/09/20%%
+vin THGBH41JXMINIO9112.
+OdometerReading | 58,000 les �Make and Model Toyota Cony 2018
+Ucense # andstate | ABC-1234, WA Motor# | sG�sHK
+[| tuercate [| wiper Replacement [| AirFiter Replacement
+[XC] change oF [| corwash | spark Pug Replacement
+[| transmision Service [| Potsn / Detating [| exnaust system Check
+[battery Replacement / check |_| Tre Rotation and Alignment [| tectonics
+[| biterentiat service [XX froke inspection / Replacement |__| Suspension and steering Check
+|| Fat tre Repar �Contant system Fush [| Blectricyoria Vehicle Battery Sve
+[ADAS (Advanced Driver Asistance Systems) Cattbration Otner
+Laver Description �Amount
+(ll Change Service (3 hous) - $75.00 per hour $225.00
+frake Inspection & Replacement (2 hous) - $75.00 per hour 3150.00
+Labor Tota! $375.00
+PortNumber PortName �Guanty Price pr Unit Amount
+N22 1 $25.0 $25.00
+3145 1 $2000 $20.00
+4455 1 $90.00 $90.00
+5566 2 $50.00 $3100.00
+Parts Toto! $235.00
+Work Order Compiled By Jason Desjardins Subtotal $610.00
+TaxRate � 8.00%
+Work Autnoized8y | Sarah Goodwin Total Tax $48.20
+�Authoring Paty Signature other
+�Authoraation Date | 11/09/20XX Total $658.80
+
+--- [Context Break] ---
+
+
+=== START OF DOCUMENT: order4.jpeg ===
+Order Number: 01234
+
+--- [Context Break] ---
+
+
+=== START OF DOCUMENT: work 2.pdf ===
+321-654-9870
+email address
+WORK ORDER
+�Gient Name lent Phone Clent mat �Order Number
+Oivia Carter 555-123-9876 | olvoGemal,com 045678
+Location 3048 Pine Ridge Apartments, Seattie, WA 78102
+Date of Order 11/09/20XX Stat Date | 11/10/20xx endate | 11/10/20xx
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: work 2.pdf ===
+321-654-9870
+email address
+WORK ORDER
+�Gient Name lent Phone Clent mat �Order Number
+Oivia Carter 555-123-9876 | olvoGemal,com 045678
+Location 3048 Pine Ridge Apartments, Seattie, WA 78102
+Date of Order 11/09/20XX Stat Date | 11/10/20xx endate | 11/10/20xx
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: work 2.pdf ===
+321-654-9870
+email address
+WORK ORDER
+�Gient Name lent Phone Clent mat �Order Number
+Oivia Carter 555-123-9876 | olvoGemal,com 045678
+Location 3048 Pine Ridge Apartments, Seattie, WA 78102
+Date of Order 11/09/20XX Stat Date | 11/10/20xx endate | 11/10/20xx
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: work 2.pdf ===
+321-654-9870
+email address
+WORK ORDER
+�Gient Name lent Phone Clent mat �Order Number
+Oivia Carter 555-123-9876 | olvoGemal,com 045678
+Location 3048 Pine Ridge Apartments, Seattie, WA 78102
+Date of Order 11/09/20XX Stat Date | 11/10/20xx endate | 11/10/20xx

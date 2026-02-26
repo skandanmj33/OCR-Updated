@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR PDF Extractor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📄 OCR PDF & Image Extractor</h1>
+            <p>Extract specific text from PDF or Image files using Tesseract.js via a Node.js Backend.</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>1. Extraction Parameters</h2>
+                <div class="input-group">
+                    <label for="filterParams">Enter keywords or regex patterns to extract (one per line):</label>
+                    <textarea id="filterParams" placeholder="Leave empty to extract everything..." rows="6"></textarea>
+                    <small>Only lines containing these keywords/patterns will be extracted.</small>
+                </div>
+            </div>
+
+            <div class="card info-card">
+                <h2>2. Output Configuration</h2>
+                <p>Extracted data will be saved to a <code>.txt</code> file in the backend directory. The file name is
+                    generated automatically based on the extracted content, and automatically opened in Notepad upon
+                    success.</p>
+            </div>
+
+            <button id="extractBtn" class="btn-primary">
+                <span class="btn-text">🚀 Extract & Save</span>
+                <span class="loader" style="display: none;"></span>
+            </button>
+
+            <div id="resultContainer" class="result-container" style="display: none;">
+                <div id="statusMessage" class="status-message"></div>
+                <div class="input-group">
+                    <label>Extracted & Filtered Text preview:</label>
+                    <textarea id="resultTextPreview" rows="10" readonly></textarea>
+                </div>
+            </div>
+        </main>
+
+        <!-- Success Modal for Archiving -->
+        <div id="archiveModal"
+            style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);">
+            <div
+                style="background-color: #fff; margin: 15% auto; padding: 25px; border: 1px solid #888; width: 80%; max-width: 500px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.2); font-family: 'Inter', sans-serif;">
+                <span onclick="document.getElementById('archiveModal').style.display='none'"
+                    style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+                <h3 style="color: #28a745; margin-top: 0;">Extraction Complete</h3>
+                <p id="archiveMessage" style="font-size: 16px; color: #333; margin: 20px 0;"></p>
+                <button onclick="document.getElementById('archiveModal').style.display='none'"
+                    style="background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 14px;">Close</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

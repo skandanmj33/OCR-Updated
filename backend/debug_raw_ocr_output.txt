@@ -1,0 +1,103 @@
+
+
+=== START OF DOCUMENT: work 2.pdf ===
+
+--- Page 1 ---
+PDF Repair
+Work Order
+Template
+Example
+
+Blank template on page 3.
+
+Try fA smartsheet for free
+
+Company Name
+123 Company Address Drive
+Fourth Floor, Suite 412
+Company City, NY 11101
+
+Your Logo
+
+321-654-9870
+email address
+WORK ORDER
+�Gient Name lent Phone Clent mat �Order Number
+Oivia Carter 555-123-9876 | olvoGemal,com 045678
+Location 3048 Pine Ridge Apartments, Seattie, WA 78102
+Date of Order 11/09/20XX Stat Date | 11/10/20xx endate | 11/10/20xx
+
+Anytime Appointment Date 11/10/20xx
+PERMISSION TO ENTER SPACE
+X | By Appointment Appointmenttime 9:00 AM
+This serves as notice that we Entered 9:00AM
+Dyed ad aiy ed (elleill entered your property today to
+perform requested repairs. Time Deported 12:00PM
+
+Requested Work Tenant reported that the kitchen sink has been leaking and causing water damage under
+Desctiption the cabinet. The faucet may need repair or replacement.
+
+een Tenant requests that the work be completed late morning due to her schedule constraints
+Technician: Jason Desjardins
+WorkPerfomes Yelper: Tamika Marshall
+~The kitchen sink faucet was replaced due to a broken valve.
+Work canpioieg, ~ Affected area under the sink was died out, and a protective liner was installed to
+Molane eed, prevent further water damage.
+�ond Costof Labor ~ Materials used: New Faucet, Water-resistant cabinet liner, Sealant
+= Labor: 3 hours @ $50 per hour
+
+Work Auinorzed By | Olivia Carter \soRcost � 75.00
+(Order Compled y Jason Desjardins MATERAISCOS � � 15000
+Chargeable To Pine Ridge Properties suBrora � � 225.00
+Clent Name & tHe Olivia Carter, nant entertaxrate | TAXRATER | 7.000%
+Approval ignatxe TOK $1575
+Date ot Approval 11/10/20Xx TOA � 24075
+
+2 swoe
+[ERROR processing work 2.pdf]
+
+
+=== START OF DOCUMENT: work1.pdf ===
+
+--- Page 1 ---
+PDF Sim ple Try M smartsheet for free
+Work Order
+Template �
+
+Senet Your Logo
+
+WORK ORDER
+
+Romy Bailey 555-678-1234 Romy@email.com
+Blank template on page 3. ee eee
+0010012 789 Maple Street, Seattle, WA 98101
+High 11/09720%% 10:00 Am 11001208x yo9ra0xx
+Jeon Desonin omy Boley
+BEI orn equesid thatthe i constioning antem at her property be inspected and repated
+
+Desctiption due to insufficient cooing. She also mentioned an issue with the system making strange noises.
+
++ The technician inspected the HVAC system, identified � blocked air fiter, and replaced it.
+
+Description + Checked reftigerant levels, which were low, and recharged the system,
+
+�of Work + Cleaned the condenser colls and tested the unit for proper operation.
+
+Completed �The cir concitioning unit is now working at full capacity, and no unusual noises were noted
+alter servicing,
+
+Explanation of Incomplete Wark No incomplete work reported.
+
+Materials and Labor
+
+Deseripten Guontiy | Piceperunt | Amount
+As FiterRepiacement 1 $1500 $1500
+Retrigerant (22) 1 $50.00 $50.00
+Labor (2hous) 2 $7500 $150.00
+Condenser Coil Cleaner 1 $2000 20.00
+
+TOTAL $235.00
+Wore Completed By �Date ond ime Completed | Wark Approved By Da
+
+Jason Desjorcins 11/09/20Xx 2:00 PM Romy Bailey 11/09/20%%
+[ERROR processing work1.pdf]

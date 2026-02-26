@@ -1,0 +1,107 @@
+
+--- Batch Extracted Entries ---
+=== START OF DOCUMENT: work1.pdf ===
+Company Name
+123 Company Address Drive
+Your Logo
+Seattle, WA 98101
+321-654-9870
+email address
+WORK ORDER
+Requester Name
+Phone
+Email
+Romy Bailey
+555-678-1234
+Romy@email.com
+Work Order ID
+Location Address
+0010012
+789 Maple Street, Seattle,
+WA 98101
+Priority Level
+Order Date and Time
+Date Needed
+Date Delivered
+High
+11/09/20XX 10.00 AM
+11/09/20XX
+11/09/20xX
+Work Assigned To
+Work Billed To
+Jason Desjardins
+Romy Bailey
+Request
+Romy requested that the air conditioning system at her property be inspected and repaired
+Description
+due to insufficient cooling: She also mentioned an issue with the system making strange noises_
+The technician inspected the HVAC system, identified a blocked air filter, and replaced it_
+Description
+Checked refrigerant levels, which were low, and recharged the system_
+of Work
+Cleaned the condenser coils and tested the unit for proper operation.
+Completed
+The air conditioning Unit is now working at full capacity, and no unusual noises were noted
+after servicing_
+Explanation of Incomplete Work
+No incomplete work reported:
+Materials and Labor
+Description
+Quantity
+Price per Unit
+Amount
+Air Filter Replacement
+$15.00
+$15.00
+Refrigerant (R-22)
+$50.00
+$50.00
+Labor (2 hours)
+$75.00
+$150.00
+Condenser Coil Cleaner
+$20.00
+20.00
+TOTAL
+5235.00
+Work Completed By
+Date and Time Completed
+Work Approved By
+Date
+Jason Desjardins
+11/09/20XX 2.00 PM
+Romy Bailey
+11/09/20XX
+
+--- [Context Break] ---
+
+WORK ORDER
+Requester Name
+Phone
+Email
+Work Order ID
+Location Address
+Priority Level
+Order Date and Time
+Date Needed
+Date Delivered
+Work Assigned To
+Work Billed To
+Request
+Description
+Description of
+Work
+Completed
+Explanation of
+Incomplete
+Work
+Materials and Labor
+Description
+Quantity
+Price per Unit
+Amount
+TOTAL
+Work Completed By
+Date and Time Completed
+Work Approved By
+Date
